@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Pavel Aladyshkin, QA engineer who also builds things">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#17150f}
+.f{animation:f 9s infinite}
+.b{transform-box:fill-box;transform-origin:center;transform:rotate(17deg);animation:b 9s infinite}
+
+@keyframes f{0%,5%{transform:translate(-190px,-76px)}8%,13%{transform:translate(-76px,-76px)}16%,21%{transform:translate(-76px,38px)}24%,29%{transform:translate(76px,38px)}32%,37%{transform:translate(76px,-38px)}40%,45%{transform:translate(0px,0px)}100%{transform:none}}
+@keyframes b{0%,45%{transform:rotate(17deg)}48%{transform:rotate(-8deg)}51%{transform:rotate(24deg)}54%,100%{transform:rotate(17deg)}}
+@media(prefers-reduced-motion:reduce){.f,.b{animation:none}}
+</style>
+<rect width="1200" height="320" rx="20" fill="#ffd23f"/>
+<text x="64" y="146" font-size="68" font-weight="800" letter-spacing="-2">Pavel Aladyshkin</text>
+<text x="66" y="200" font-size="31" font-weight="500">QA engineer who also builds things</text>
+<path d="M768 52h26v26h-26zM806 52h26v26h-26zM844 52h26v26h-26zM882 52h26v26h-26zM920 52h26v26h-26zM958 52h26v26h-26zM996 52h26v26h-26zM1034 52h26v26h-26zM1072 52h26v26h-26zM1110 52h26v26h-26zM768 90h26v26h-26zM806 90h26v26h-26zM844 90h26v26h-26zM882 90h26v26h-26zM920 90h26v26h-26zM958 90h26v26h-26zM996 90h26v26h-26zM1034 90h26v26h-26zM1072 90h26v26h-26zM1110 90h26v26h-26zM768 128h26v26h-26zM806 128h26v26h-26zM844 128h26v26h-26zM882 128h26v26h-26zM920 128h26v26h-26zM958 128h26v26h-26zM996 128h26v26h-26zM1034 128h26v26h-26zM1072 128h26v26h-26zM1110 128h26v26h-26zM768 166h26v26h-26zM806 166h26v26h-26zM844 166h26v26h-26zM882 166h26v26h-26zM920 166h26v26h-26zM958 166h26v26h-26zM1034 166h26v26h-26zM1072 166h26v26h-26zM1110 166h26v26h-26zM768 204h26v26h-26zM806 204h26v26h-26zM844 204h26v26h-26zM882 204h26v26h-26zM920 204h26v26h-26zM958 204h26v26h-26zM996 204h26v26h-26zM1034 204h26v26h-26zM1072 204h26v26h-26zM1110 204h26v26h-26zM768 242h26v26h-26zM806 242h26v26h-26zM844 242h26v26h-26zM882 242h26v26h-26zM920 242h26v26h-26zM958 242h26v26h-26zM996 242h26v26h-26zM1034 242h26v26h-26zM1072 242h26v26h-26zM1110 242h26v26h-26z" fill="#17150f"/>
+<rect class="b" x="996" y="166" width="26" height="26" fill="#e5341d"/>
+<rect class="f" x="987" y="157" width="44" height="44" rx="5" fill="none" stroke="#e5341d" stroke-width="4"/>
+</svg>
